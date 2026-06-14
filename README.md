@@ -1,4 +1,7 @@
- <h1 align="center">Hi 👋, I'm Deepak Kumar</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=250&section=header&text=Deepak%20Kumar&fontSize=50&fontAlignY=40&desc=Full%20Stack%20MERN%20Developer&descAlignY=60" width="100%"/>
+</p>
+<h1 align="center">Hi 👋, I'm Deepak Kumar</h1>
 <h3 align="center">A passionate fA passionate Full Stack Web Developer (MERN Stack) developer from India</h3>
   
 <img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
