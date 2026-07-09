@@ -17,7 +17,6 @@
 
 - 🎓 I’m currently pursuing **B.Tech in Computer Engineering**
 - 💻 I’m a **Full Stack MERN Developer** with a strong interest in building secure and scalable web applications
-- 🔭 I’m currently working on **Hospital Management Portal**
 - 🌱 I’m currently learning **Advanced React.js, Node.js, REST APIs, and scalable full-stack development**
 - 👯 I’m open to collaborating on **MERN Stack projects and real-world web applications**
 - 💬 Ask me about **React.js, Node.js, Express.js, MongoDB, JWT Authentication**
