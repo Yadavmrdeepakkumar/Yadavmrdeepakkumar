@@ -31,26 +31,21 @@
 - Implemented **JWT Authentication** and **Role-Based Access Control**
 - Built a responsive frontend using **React.js**
 - Developed secure **REST APIs** and integrated **MongoDB**
-
-## 2. Gym Management System
+  
+## 2. Prescripto – Full Stack Health Monitoring System
+- Developed a **full-stack healthcare / prescription management system**
+- Worked on health monitoring, patient-related modules, and dashboard-based management
+- Focused on frontend-backend integration and secure data handling
+  
+## 3. Gym Management System
 - Built a web-based **Gym Management System** for managing members, subscriptions, and workout plans
 - Designed responsive frontend pages and integrated backend modules for management operations
 - Focused on clean UI and structured database handling
 
-## 3. Quiz App
+## 4. Quiz App
 - Developed a full-stack **Quiz Application**
 - Implemented user authentication and quiz participation flow
 - Designed an interactive and responsive user interface
-
-## 4. E-Ticket Service
-- Built an **E-Ticket Service platform** for booking and managing digital tickets
-- Designed booking flow, user interaction screens, and backend integration structure
-- Focused on usability and responsive design
-
-## 5. Prescripto – Full Stack Health Monitoring System
-- Developed a **full-stack healthcare / prescription management system**
-- Worked on health monitoring, patient-related modules, and dashboard-based management
-- Focused on frontend-backend integration and secure data handling
 
 ---
 
