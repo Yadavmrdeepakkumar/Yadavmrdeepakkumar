@@ -1,39 +1,174 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=250&section=header&text=Deepak%20Kumar&fontSize=50&fontAlignY=40&desc=Full%20Stack%20MERN%20Developer&descAlignY=60" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=260&section=header&text=Deepak%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer%20%7C%20Computer%20Engineering%20Student&descAlignY=58&descSize=20" width="100%"/>
 </p>
-<h1 align="center">Hi 👋, I'm Deepak Kumar</h1>
-<h3 align="center">A passionate fA passionate Full Stack Web Developer (MERN Stack) developer from India</h3>
-  
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yadavmrdeepakkumar&label=Profile%20views&color=0e75b6&style=flat" alt="yadavmrdeepakkumar" /> </p>
 
+<h1 align="center">Welcome to Deepak Kumar's GitHub Profile 👋</h1>
+<h3 align="center">Full Stack MERN Developer | Passionate about building real-world web applications</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Full+Stack+MERN+Developer;React.js+%7C+Node.js+%7C+MongoDB+%7C+Express.js;Building+Real+World+Projects;Always+Learning+and+Improving" alt="Typing SVG" />
+</p>
+
+---
+
+<img align="right" alt="Coding" width="350" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
+
+## 🙋‍♂️ About Me
+
+- 🎓 I’m currently pursuing **B.Tech in Computer Engineering**
+- 💻 I’m a **Full Stack MERN Developer** with a strong interest in building secure and scalable web applications
 - 🔭 I’m currently working on **Hospital Management Portal**
+- 🌱 I’m currently learning **Advanced React.js, Node.js, REST APIs, and scalable full-stack development**
+- 👯 I’m open to collaborating on **MERN Stack projects and real-world web applications**
+- 💬 Ask me about **React.js, Node.js, Express.js, MongoDB, JWT Authentication**
+- ⚡ Fun fact: **I enjoy building practical projects that solve real-world problems**
 
-- 🌱 I’m currently learning **Advanced React.js, Node.js, REST APIs**
+<br>
 
-- 👯 I’m looking to collaborate on **Student Certificate Verification System**
+# 🚀 Projects
 
-- 🤝 I’m looking for help with **MERN Stack Projects**
+## 1. Student Certificate Verification System
+- Developed a **MERN Stack-based Student Certificate Verification System**
+- Implemented **JWT Authentication** and **Role-Based Access Control**
+- Built a responsive frontend using **React.js**
+- Developed secure **REST APIs** and integrated **MongoDB**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Yadavmrdeepakkumar](https://github.com/Yadavmrdeepakkumar)
+## 2. Gym Management System
+- Built a web-based **Gym Management System** for managing members, subscriptions, and workout plans
+- Designed responsive frontend pages and integrated backend modules for management operations
+- Focused on clean UI and structured database handling
 
-- 💬 Ask me about **React.js, Node.js, MongoDB, JWT Authentication**
+## 3. Quiz App
+- Developed a full-stack **Quiz Application**
+- Implemented user authentication and quiz participation flow
+- Designed an interactive and responsive user interface
 
-- 📫 How to reach me **dkumar08443@gmail.com**
+## 4. E-Ticket Service
+- Built an **E-Ticket Service platform** for booking and managing digital tickets
+- Designed booking flow, user interaction screens, and backend integration structure
+- Focused on usability and responsive design
 
-- ⚡ Fun fact **I build things that make hospitals run smoother!**
+## 5. Prescripto – Full Stack Health Monitoring System
+- Developed a **full-stack healthcare / prescription management system**
+- Worked on health monitoring, patient-related modules, and dashboard-based management
+- Focused on frontend-backend integration and secure data handling
 
-<h3 align="left">Connect with me:</h3>
+---
+
+# 🛠 Skills & Technologies
+
+## Programming
+- C
+- Python
+- JavaScript
+
+## MERN Stack
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+
+## Frontend
+- HTML
+- CSS
+- React.js
+
+## Database
+- MongoDB
+- MySQL
+- DBMS
+
+## Core Concepts
+- Data Structures & Algorithms (DSA)
+- REST API
+- JWT Authentication
+
+## Tools & Technologies
+- Git
+- GitHub
+- Postman
+
+---
+
+# 🏆 Certificates
+
+## AWS & Cloud
+- [AWS Academy Graduate – Cloud Foundations](https://www.credly.com/go/wjPWmM5U)
+- [AWS Academy Graduate – Machine Learning Foundations](https://www.credly.com/go/3NQKPVEY)
+
+## Data / Programming / Software
+- **Data Analysis Using Python – IBM Skills Network**
+- **Database and SQL**
+- **Software Engineering Fundamentals – Software Development and Testing**
+- **Explore Machine Learning using Python**
+- **Linux Essentials**
+- **Career Explorer Job Simulation**
+
+## Certificate Gallery
 <p align="left">
-<a href="https://linkedin.com/in/deepak kumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deepak kumar" height="30" width="40" /></a>
-<a href="https://instagram.com/yadavmrdeepakkumar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yadavmrdeepakkumar" height="30" width="40" /></a>
+  <a href="https://www.credly.com/go/3NQKPVEY" target="_blank">
+    <img src="https://img.shields.io/badge/AWS%20Machine%20Learning%20Foundations-View%20Certificate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  </a>
+  <a href="https://www.credly.com/go/wjPWmM5U" target="_blank">
+    <img src="https://img.shields.io/badge/AWS%20Cloud%20Foundations-View%20Certificate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+> You can also add direct public certificate links for IBM / Infosys / Cisco / Forage certificates below once available.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yadavmrdeepakkumar&show_icons=true&locale=en&layout=compact" alt="yadavmrdeepakkumar" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yadavmrdeepakkumar&show_icons=true&locale=en" alt="yadavmrdeepakkumar" /></p>
+# 🌐 Connect With Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yadavmrdeepakkumar&" alt="yadavmrdeepakkumar" /></p>
+ # 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Yadavmrdeepakkumar" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/deepak-kumar-6400aa293/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/yadavmrdeepakkumar" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:deepakkumar.121026@marwadiuniversity.ac.in">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+- 📫 **Email:** deepakkumar.121026@marwadiuniversity.ac.in
+- 👨‍💻 **GitHub:** [github.com/Yadavmrdeepakkumar](https://github.com/Yadavmrdeepakkumar)
+- 💼 **LinkedIn:** [deepak-kumar-6400aa293](https://www.linkedin.com/in/deepak-kumar-6400aa293/)
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yadavmrdeepakkumar&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yadavmrdeepakkumar&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yadavmrdeepakkumar&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 👀 Profile Views
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Yadavmrdeepakkumar&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+
+---
+
+# ✨ Quote
+
+<p align="center">
+  <i>"Code. Learn. Build. Improve. Repeat."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+</p>
