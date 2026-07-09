@@ -142,17 +142,6 @@
 - 💼 **LinkedIn:** [deepak-kumar-6400aa293](https://www.linkedin.com/in/deepak-kumar-6400aa293/)
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yadavmrdeepakkumar&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yadavmrdeepakkumar&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yadavmrdeepakkumar&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 # 👀 Profile Views
